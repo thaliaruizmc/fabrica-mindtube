@@ -35,5 +35,9 @@ Escribe a Claude: «abre mis claves». Se abre un archivo donde pegas:
 
 Tus vídeos aparecen en **Vídeos listos**, con título, descripción y el crédito de la música (déjalo en la descripción).
 
+## Videos que YouTube sí monetiza
+La Fábrica revisa cada guion, idea y título con las **reglas nuevas de YouTube**: nada repetitivo, nada falso, nada copiado,
+y que tus videos no se parezcan demasiado entre sí. Escribe **/revisar-patron** y el nombre de tu canal para revisarlo.
+
 ## Si algo falla
 Cópiale a Claude el error y dile «arréglalo». Si no sale, escríbelo en la comunidad.
